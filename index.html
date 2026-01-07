@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K7-JOKI  | Layanan Joki Professional</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,700;0,900;1,700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+ <nav>
+<div class="logo">
+  <img src="Salinan dari K7 (2) (1).png" alt="X-JOKI Logo" >
+  <span class="logo-text">K7-JOKI</span>
+</div>
+
+
+ </nav>
+
+   <header class="hero hero-main">
+  <div class="container">
+    <div class="hero-content" data-aos="fade-up">
+      <h1>
+        Tingkatkan Rank Anda <br>
+        Bersama <span>Pro Player</span>
+      </h1>
+      <p>
+        Layanan joki tercepat, teraman, dan terpercaya di tahun 2025.
+        Berhenti terjebak di rank yang sama!
+      </p>
+      <div class="hero-btns">
+        <a href="#Harga" class="btn-main">Ayo Order</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- HERO PROMO BARU -->
+<header class="hero-new">
+  <div class="hero-inner">
+    
+    <span class="badge">✨ Joki Rank Terpercaya #1</span>
+
+    <h1>Naik Rank Jadi <span>Lebih Mudah</span></h1>
+
+    <p>
+      Layanan joki rank Mobile Legends profesional dengan harga terjangkau.
+      Proses cepat, aman, dan terpercaya untuk semua rank.
+    </p>
+
+    <div class="hero-info">
+      <span>🛡 100% Aman</span>
+      <span>⚡ Proses Cepat</span>
+      <span>💎 Harga Terjangkau</span>
+    </div>
+
+    <div class="hero-btns">
+  <button class="btn-primary" onclick="goOrder()">Order Sekarang</button>
+  <button class="btn-secondary" onclick="goHarga()">Lihat Harga</button>
+   </div>
+
+
+  </div>
+
+  <div class="promo-card">
+    <h3>1000+</h3>
+    <p>Order Selesai</p>
+    <div class="promo">
+      <span>PROMO</span>
+      <h4>Rp 200.000</h4>
+      <small>Untuk Joki Pertama</small>
+    </div>
+  </div>
+</header>
+
+
+    <section id="Harga" class="container">
+        <h2 class="section-title" data-aos="fade-right">Pilih Rank Kamu</h2>
+        <div class="grid-games">
+            <div class="game-card" data-aos="zoom-in" onclick="selectGame('GrandMaster')">
+                <img src="gm.png" alt="MLBB">
+                <div class="game-info">
+                    <h3>GrandMaster</h3>
+                    <p>3.000 Per Star</p>
+                </div>
+            </div>
+            <div class="game-card" data-aos="zoom-in" data-aos-delay="100" onclick="selectGame('Epic')">
+                <img src="epic.png" alt="FF">
+                <div class="game-info">
+                    <h3>Epic</h3>
+                    <p>5.000 Per Star</p>
+                </div>
+            </div>
+              <div class="game-card" data-aos="zoom-in" data-aos-delay="100" onclick="selectGame('Legend')">
+                <img src="legend.png" alt="FF">
+                <div class="game-info">
+                    <h3>Legends </h3>
+                    <p>8.000 Per Star</p>
+                </div>
+            </div>
+              <div class="game-card" data-aos="zoom-in" data-aos-delay="100" onclick="selectGame('Mythic')">
+                <img src="mythic.png" alt="FF">
+                <div class="game-info">
+                    <h3>Mythic Glory</h3>
+                    <p>10.000 Per Star</p>
+                </div>
+            </div>
+            </div>
+    </section>
+
+    <section id="order" class="container order-section" data-aos="fade-up">
+        <div class="card-form">
+            <div class="form-header">
+                <span class="step">1</span>
+                <h3>Informasi Akun & Joki</h3>
+            </div>
+            <div class="form-body">
+                <div class="input-group">
+                    <label>Email/Username</label>
+                    <input type="text" placeholder="Masukkan Email Akun">
+                </div>
+                <div class="input-group">
+                    <label>No Telephone</label>
+                    <input type="text" placeholder="Masukkan No HP">
+                </div>
+                <div class="input-group">
+            <label>Rank yang Dipilih</label>
+            <input type="text" id="selected-rank-input" readonly placeholder="Pilih rank di atas..." style="background: #2d3748; color: #0ea5e9; font-weight: bold;">
+            </div>
+                    <div class="input-group">
+                    <label>Jumlah Bintang</label>
+                    <input type="text" placeholder="Masukkan Jumlah Bintang">
+                    </div>
+                <button class="btn-submit" onclick="prosesOrder()">Pesan Joki Sekarang</button>
+            </div>
+        </div>
+    </section>
+<section id="pembayaran" class="container order-section">
+    <div class="card-form">
+        <div class="form-header">
+            <span class="step">2</span>
+            <h3>Pilih Metode Pembayaran</h3>
+        </div>
+        
+        <div class="payment-grid">
+            <div class="payment-item" onclick="selectPayment(this, 'QRIS')">
+                <div class="payment-logo">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/a/a2/Logo_QRIS.svg" alt="QRIS">
+                </div>
+                <div class="payment-name">QRIS (OVO, Dana, LinkAja)</div>
+                <div class="check-icon">✓</div>
+            </div>
+
+            <div class="payment-item" onclick="selectPayment(this, 'VA')">
+                <div class="payment-logo">VA</div>
+                <div class="payment-name">Virtual Account (BCA, Mandiri, BNI)</div>
+                <div class="check-icon">✓</div>
+            </div>
+
+            <div class="payment-item" onclick="selectPayment(this, 'E-Wallet')">
+                <div class="payment-logo">📱</div>
+                <div class="payment-name">E-Wallet (Dana, ShopeePay, GoPay)</div>
+                <div class="check-icon">✓</div>
+            </div>
+
+            <div class="payment-item" onclick="selectPayment(this, 'Store')">
+                <div class="payment-logo">🏪</div>
+                <div class="payment-name">Alfamart / Indomaret</div>
+                <div class="check-icon">✓</div>
+            </div>
+        </div>
+
+        <input type="hidden" id="selected-method" value="">
+        
+        <div class="total-pembayaran">
+            <span>Total Bayar:</span>
+            <h2 id="total-harga">Rp 0</h2>
+        <button class="btn-submit" onclick="konfirmasiPembayaran()">
+        Konfirmasi Pembayaran
+        </button>
+</section>
+<section class="testimoni">
+    <div class="container">
+        <div class="testi-header" data-aos="fade-up">
+            <h2>Testimoni Pelanggan</h2>
+            <p>Apa kata mereka yang sudah menggunakan layanan kami</p>
+        </div>
+
+        <div class="testi-grid">
+            <div class="testi-card" onclick="selectTesti(this)">
+                <div class="card-top">
+                    <img src="https://i.pravatar.cc/150?u=ahmad" alt="Avatar">
+                    <div class="user-info">
+                        <h4>Ahmad Rizki</h4>
+                        <span>Epic → Legend</span>
+                    </div>
+                    <i class="quote-icon">”</i>
+                </div>
+                <div class="rating">★★★★★</div>
+                <p>"Pelayanan sangat cepat dan profesional! Dalam 2 hari sudah sampai Legend. Rekomen banget!"</p>
+            </div>
+
+            <div class="testi-card" onclick="selectTesti(this)">
+                <div class="card-top">
+                    <img src="https://i.pravatar.cc/150?u=siti" alt="Avatar">
+                    <div class="user-info">
+                        <h4>Siti Nurhaliza</h4>
+                        <span>Master → Grandmaster</span>
+                    </div>
+                    <i class="quote-icon">”</i>
+                </div>
+                <div class="rating">★★★★★</div>
+                <p>"Jokinya ramah dan komunikatif. Update progress terus. Puas banget sama hasilnya!"</p>
+            </div>
+
+            <div class="testi-card" onclick="selectTesti(this)">
+                <div class="card-top">
+                    <img src="https://i.pravatar.cc/150?u=budi" alt="Avatar">
+                    <div class="user-info">
+                        <h4>Budi Santoso</h4>
+                        <span>Legend → Mythic</span>
+                    </div>
+                    <i class="quote-icon">”</i>
+                </div>
+                <div class="rating">★★★★★</div>
+                <p>"Akhirnya sampai Mythic! Prosesnya cepat dan aman. Terima kasih K7 Joki!"</p>
+            </div>
+        </div>
+    </div>
+</section>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+
+    <footer class="main-footer">
+    <div class="container footer-content">
+        <div class="footer-col branding">
+            <div class="footer-logo">
+                <img src="Salinan dari K7 (2) (1).png" alt="K7 Joki Logo">
+                <span>K7 Joki</span>
+            </div>
+            <p>Platform joki rank Mobile Legends terpercaya dengan layanan profesional dan harga terjangkau.</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Link Cepat</h4>
+            <ul>
+                <li><a href="#">Beranda</a></li>
+                <li><a href="#">Paket</a></li>
+                <li><a href="#">Fitur</a></li>
+                <li><a href="#">Testimoni</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Layanan</h4>
+            <ul>
+                <li><a href="#">Joki Rank</a></li>
+                <li><a href="#">Top Up Diamonds</a></li>
+                <li><a href="#">Weekly Diamond Pass</a></li>
+                <li><a href="#">Starlight Member</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Hubungi Kami</h4>
+            <ul class="contact-links">
+                <li><a href="#"><i class="icon-whatsapp"></i> WhatsApp</a></li>
+                <li><a href="#"><i class="icon-instagram"></i> Instagram</a></li>
+                <li><a href="#"><i class="icon-email"></i> Email</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <div class="container bottom-flex">
+            <p>&copy; 2026 K7 Joki. All rights reserved.</p>
+            <div class="legal-links">
+                <a href="#">Syarat & Ketentuan</a>
+                <a href="#">Kebijakan Privasi</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
